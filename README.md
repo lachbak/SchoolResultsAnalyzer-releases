@@ -6,7 +6,7 @@
 
 ## التنزيل
 
-**[تنزيل الإصدار 2.1.0](https://raw.githubusercontent.com/lachbak/SchoolResultsAnalyzer-releases/main/exe/SchoolResultsAnalyzer-2.1.0-x64.exe)** (ملف واحد يُفتح مباشرة، دون تثبيت)
+**[تنزيل الإصدار 2.1.1](https://raw.githubusercontent.com/lachbak/SchoolResultsAnalyzer-releases/main/exe/SchoolResultsAnalyzer-2.1.1-x64.exe)** (ملف واحد يُفتح مباشرة، دون تثبيت)
 
 ## عند أول تشغيل
 
@@ -21,7 +21,7 @@
 للتأكد من أن الملف أصلي، قارن بصمته SHA-256 بالقيمة المكتوبة في [latest.json](latest.json):
 
 ```powershell
-Get-FileHash .\SchoolResultsAnalyzer-2.1.0-x64.exe
+Get-FileHash .\SchoolResultsAnalyzer-2.1.1-x64.exe
 ```
 
 ## التجربة والاشتراك
